@@ -1,0 +1,35 @@
+{
+  "new_book": {
+    "id": 1,
+    "title": "New book",
+    "description": "New description",
+    "pageCount": 100,
+    "excerpt": "New excerpt",
+    "publishDate": "2025-09-06T20:12:33.565Z"
+  },
+  "update_book": {
+    "id": 1,
+    "title": "Updated book",
+    "description": "Updated description",
+    "pageCount": 100,
+    "excerpt": "Updated excerpt",
+    "publishDate": "2025-09-06T20:12:33.565Z"
+  },
+  "invalid_request_book": {
+    "id": 1,
+    "title": 1,
+    "description": "Updated description",
+    "pageCount": 100,
+    "excerpt": "Updated excerpt",
+    "publishDate": "2025-09-06T20:12:33.565Z"
+  },
+  "update_non_existing_book": {
+    "id": 99999,
+    "title": "Updated book",
+    "description": "Updated description",
+    "pageCount": 100,
+    "excerpt": "Updated excerpt",
+    "publishDate": "2025-09-06T20:12:33.565Z"
+  }
+}
+

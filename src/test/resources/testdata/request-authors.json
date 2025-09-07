@@ -1,0 +1,26 @@
+{
+  "new_author": {
+    "id": 1,
+    "idBook": 1,
+    "firstName": "new firstName",
+    "lastName": "new lastName"
+  },
+  "update_author": {
+    "id": 1,
+    "idBook": 1,
+    "firstName": "Updated firstName",
+    "lastName": "Updated lastName"
+  },
+  "invalid_request_author": {
+    "id": 1,
+    "idBook": 1,
+    "firstName": 1,
+    "lastName": "Updated lastName"
+  },
+  "update_non_existing_author": {
+    "id": 99999,
+    "idBook": 1,
+    "firstName": "Updated firstName",
+    "lastName": "Updated lastName"
+  }
+}
